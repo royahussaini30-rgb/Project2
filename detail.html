@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roya Creates | Case Study</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container d-flex align-items-center gap-3"
+         aria-label="Main navigation">
+      <a class="navbar-brand" href="index.html">Roya Creates</a>
+
+      <ul class="desktop-nav navbar-nav flex-row gap-3">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link active" href="detail.html" aria-current="page">Case Study</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions d-flex flex-wrap align-items-center gap-2">
+        <button class="btn btn-outline theme-primary" id="theme-toggle"
+                type="button" aria-pressed="false">
+          Dark mode
+        </button>
+        <span class="badge saved-badge" role="status">
+          Saved: <span id="saved-count">0</span>
+        </span>
+        <button class="btn btn-outline theme-primary mobile-menu-button"
+                id="menu-open" type="button"
+                aria-haspopup="dialog" aria-controls="mobile-menu">
+          Menu
+        </button>
+      </div>
+
+      <dialog class="dialog mobile-menu" id="mobile-menu"
+              aria-labelledby="menu-title">
+        <div class="d-flex justify-content-between align-items-center gap-3">
+          <h2 id="menu-title">Menu</h2>
+          <form method="dialog">
+            <button class="btn btn-outline theme-primary" type="submit">Close</button>
+          </form>
+        </div>
+        <ul class="navbar-nav">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="detail.html" aria-current="page">Case Study</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </dialog>
+    </nav>
+  </header>
+
+  <main class="container py-5" id="project-detail">
+    <header class="mb-4">
+      <a href="index.html#projects">Back to projects</a>
+      <h1 class="mt-3" id="project-title">Project case study</h1>
+      <p class="lead" id="project-intro">Explore the idea and design behind this project.</p>
+    </header>
+
+    <div class="row g-4">
+      <div class="col-12 md:col-8">
+        <section aria-labelledby="overview-title">
+          <h2 id="overview-title">Overview</h2>
+          <p id="project-overview"></p>
+
+          <figure id="project-media" hidden>
+            <img class="img-fluid rounded" id="project-image" alt="">
+          </figure>
+        </section>
+
+        <section class="mt-4" aria-labelledby="key-points-title">
+          <h2 id="key-points-title">Key design points</h2>
+          <p id="project-key-point"></p>
+          <button class="btn btn-outline theme-primary" id="read-more-toggle"
+                  type="button" aria-expanded="false" aria-controls="project-more"
+                  hidden>
+            Read more
+          </button>
+          <p class="mt-3" id="project-more" hidden></p>
+        </section>
+
+        <section class="mt-4" aria-labelledby="faq-title">
+          <h2 id="faq-title">Frequently asked questions</h2>
+          <div class="accordion">
+            <details class="accordion-item">
+              <summary class="p-3">What kind of project is this?</summary>
+              <div class="accordion-body" id="faq-format"></div>
+            </details>
+            <details class="accordion-item">
+              <summary class="p-3">What was the main design focus?</summary>
+              <div class="accordion-body" id="faq-focus"></div>
+            </details>
+          </div>
+        </section>
+      </div>
+
+      <aside class="col-12 md:col-4" aria-labelledby="project-info-title">
+        <section class="card p-3">
+          <h2 id="project-info-title">Project information</h2>
+          <dl class="project-meta-grid">
+            <dt>Category</dt>
+            <dd id="project-category"></dd>
+            <dt>Format</dt>
+            <dd id="project-format"></dd>
+            <dt>Design focus</dt>
+            <dd id="project-focus"></dd>
+          </dl>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4">
+    <div class="container footer-content">
+      <p>© 2026 Roya Creates</p>
+      <a href="contact.html">Contact me</a>
+    </div>
+  </footer>
+</body>
+</html>
