@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roya Creates | Contact</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container d-flex align-items-center gap-3"
+         aria-label="Main navigation">
+      <a class="navbar-brand" href="index.html">Roya Creates</a>
+
+      <ul class="desktop-nav navbar-nav flex-row gap-3">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="detail.html">Case Study</a></li>
+        <li><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions d-flex flex-wrap align-items-center gap-2">
+        <button class="btn btn-outline theme-primary" id="theme-toggle"
+                type="button" aria-pressed="false">
+          Dark mode
+        </button>
+        <span class="badge saved-badge" role="status">
+          Saved: <span id="saved-count">0</span>
+        </span>
+        <button class="btn btn-outline theme-primary mobile-menu-button"
+                id="menu-open" type="button"
+                aria-haspopup="dialog" aria-controls="mobile-menu">
+          Menu
+        </button>
+      </div>
+
+      <dialog class="dialog mobile-menu" id="mobile-menu"
+              aria-labelledby="menu-title">
+        <div class="d-flex justify-content-between align-items-center gap-3">
+          <h2 id="menu-title">Menu</h2>
+          <form method="dialog">
+            <button class="btn btn-outline theme-primary" type="submit">Close</button>
+          </form>
+        </div>
+        <ul class="navbar-nav">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="detail.html">Case Study</a></li>
+          <li><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </dialog>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-12 md:col-8 lg:col-6">
+        <h1>Contact me</h1>
+        <p class="lead">Have a question about a project? Choose a topic and write your message below.</p>
+
+        <form class="card p-4" id="contact-form" method="post"
+              aria-describedby="form-note">
+          <p id="form-note">This portfolio demo checks your message in the browser.</p>
+
+          <div class="row g-3">
+            <div class="col-12 md:col-6">
+              <label class="form-label" for="first-name">First name</label>
+              <input class="form-control" id="first-name" name="firstName"
+                     type="text" autocomplete="given-name" required>
+            </div>
+
+            <div class="col-12 md:col-6">
+              <label class="form-label" for="last-name">Last name</label>
+              <input class="form-control" id="last-name" name="lastName"
+                     type="text" autocomplete="family-name" required>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label" for="email">Email</label>
+              <input class="form-control" id="email" name="email"
+                     type="email" autocomplete="email" required>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label" for="topic">Topic</label>
+              <select class="form-select" id="topic" name="topic" required>
+                <option value="">Choose a topic</option>
+                <option value="web-design">Web design</option>
+                <option value="branding">Branding</option>
+                <option value="graphic-design">Graphic design</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-control" id="message" name="message"
+                        rows="5" maxlength="500"
+                        aria-describedby="message-count" required></textarea>
+              <p class="form-text" id="message-count">0 / 500 characters</p>
+            </div>
+
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" id="consent" name="consent"
+                       type="checkbox" required>
+                <label class="form-check-label" for="consent">
+                  I agree to enter my information for this demo.
+                </label>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <button class="btn btn-solid theme-primary" id="send-message"
+                      type="submit" disabled>
+                Send
+              </button>
+              <p class="mt-3 mb-0" id="form-status" role="status"></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4">
+    <div class="container footer-content">
+      <p>© 2026 Roya Creates</p>
+      <a href="contact.html">Contact me</a>
+    </div>
+  </footer>
+</body>
+</html>
